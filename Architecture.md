@@ -464,7 +464,7 @@ flowchart LR
 
 ---
 
-## 13. Interview Questions and Answers
+## 13. FAQ
 
 **Why agentic AI instead of a rules engine?**
 Detection stays as rules. The agent adds what rules do badly: deciding what to check based on what it finds, reading written procedures, and explaining its recommendation.
