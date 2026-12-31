@@ -1,6 +1,6 @@
 ﻿# Cold-Chain Agentic AI: Interview Preparation
 
-## ABOUT
+## Overview
 
 Refrigerated trucks carry goods like vaccines and frozen food that spoil if the temperature leaves a safe range. When that happens, someone has to find the cause, follow the right procedure, contact the driver, send a technician and confirm the cargo recovered.
 
