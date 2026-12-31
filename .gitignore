@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Personal
+RESUME.md
+
+# Generated at runtime (database, checkpoints, logs)
+data/runtime/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "SOP-TEMP-01", "title": "High-temperature excursion response",
+    "source": "Cold_Chain_Incident_SOP_v2.md section 1 (adapted)",
+    "event_types": ["high_temp"], "cargo_types": ["fresh_produce", "chilled_dairy", "vaccines", "frozen_food"],
+    "keywords": ["high", "temperature", "excursion", "warm", "above", "breach", "door", "ambient", "restart", "cooling"],
+    "text": "A breach is declared when temperature stays above the cargo maximum for 2 consecutive readings. Contact the driver immediately to check the door seal and restart or reset the cooling unit. If the delay to destination exceeds 1 hour and temperature has not recovered, divert to the nearest emergency cold-storage facility. Verify recovery with 3 consecutive in-range readings.",
+    "actions": ["notify_driver"]
+  },
+  {
+    "id": "SOP-TEMP-02", "title": "Low-temperature (freeze risk) excursion response",
+    "source": "SOP-TEMP-02 (synthetic POC SOP)",
+    "event_types": ["low_temp"], "cargo_types": ["chilled_dairy", "fresh_produce", "vaccines"],
+    "keywords": ["low", "freeze", "freezing", "below", "setpoint", "drift", "too cold", "temperature"],
+    "text": "Below-range readings risk freezing damage, which is irreversible for dairy, produce and vaccines. Instruct the driver to verify and reset the unit setpoint to the cargo profile value. Do not open the cargo area unless the driver confirms safe conditions. Verify recovery with 3 consecutive in-range readings.",
+    "actions": ["notify_driver"]
+  },
+  {
+    "id": "SOP-EQUIP-01", "title": "Refrigeration unit failure",
+    "source": "SOP-EQUIP-01 (synthetic POC SOP)",
+    "event_types": ["high_temp", "low_temp"], "cargo_types": ["vaccines", "fresh_produce", "chilled_dairy", "frozen_food"],
+    "keywords": ["compressor", "fault", "failure", "refrigeration", "unit", "alarm", "degraded", "inspection", "backup", "capacity"],
+    "text": "If the unit reports a compressor fault or degraded capacity, request an emergency refrigeration inspection and instruct the driver to switch to the backup unit if available. Critical severity with an equipment fault must be escalated to the Tier 2 Logistics Manager regardless of recovery. If the vehicle cannot hold range, divert to emergency cold storage.",
+    "actions": ["request_refrigeration_inspection", "notify_driver"]
+  },
+  {
+    "id": "SOP-SENSOR-01", "title": "Sensor failure or stuck readings",
+    "source": "SOP-SENSOR-01 (synthetic POC SOP)",
+    "event_types": ["sensor_failure"], "cargo_types": ["vaccines", "fresh_produce", "chilled_dairy", "frozen_food"],
+    "keywords": ["sensor", "stuck", "probe", "no update", "invalid", "missing", "readings", "unreliable", "handheld"],
+    "text": "Identical or invalid readings mean the cargo temperature is unknown and must not be treated as in range. Instruct the driver to take a handheld probe reading and report it. Request a sensor inspection or replacement at the next stop. Recovery requires fresh, varying, in-range readings.",
+    "actions": ["request_refrigeration_inspection", "notify_driver"]
+  },
+  {
+    "id": "SOP-ESC-01", "title": "Escalation rules",
+    "source": "Cold_Chain_Incident_SOP_v2.md section 3 (adapted)",
+    "event_types": ["high_temp", "low_temp", "sensor_failure"], "cargo_types": ["vaccines", "fresh_produce", "chilled_dairy", "frozen_food"],
+    "keywords": ["escalate", "escalation", "manager", "tier 2", "unresolved", "critical", "recovery", "verify"],
+    "text": "Critical incidents, equipment-fault incidents and any incident that has not recovered after corrective actions are escalated to the Tier 2 Logistics Manager. A rejected corrective action also triggers escalation. Close an incident only after 3 consecutive in-range readings.",
+    "actions": []
+  },
+  {
+    "id": "SOP-VAX-01", "title": "Vaccine and pharma cargo handling",
+    "source": "SOP-VAX-01 (synthetic POC SOP)",
+    "event_types": ["high_temp", "low_temp", "sensor_failure"], "cargo_types": ["vaccines"],
+    "keywords": ["vaccine", "vaccines", "pharma", "quarantine", "2-8", "stability", "release"],
+    "text": "Vaccine cargo must stay within 2.0 to 8.0 C. Any excursion beyond 60 minutes is critical. Affected lots are quarantined at destination until quality assurance reviews the temperature record.",
+    "actions": []
+  }
+]
